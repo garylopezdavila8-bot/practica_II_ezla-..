@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\practica_ii_ezla\\Practica_II_parte2\\lib\\gson-2.10.1.jar"
+    ]
+}
